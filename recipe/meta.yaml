@@ -27,7 +27,7 @@ requirements:
     - glslang
     - make         # [unix]
     - ninja        # [win]
-    - pkg-config   # [unix]
+    - pkgconf      # [unix]
   host:
     - libvulkan-headers  {{ version }}
     - libvulkan-loader   {{ version }}
