@@ -1,7 +1,7 @@
 # For this repo, v**** tags exists, but apparently the stable tags (the one corresponding to versions
 # that are available for download at https://vulkan.lunarg.com/sdk/home) are the vulkan-sdk-*** ones
 # See https://github.com/KhronosGroup/Vulkan-Headers#version-tagging-scheme
-{% set version = "1.4.363.0" %}
+{% set version = "1.4.370.0" %}
 
 package:
   name: vulkan-tools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/KhronosGroup/Vulkan-Tools/archive/refs/tags/vulkan-sdk-{{ version }}.tar.gz
-  sha256: 6cbeb83294434e636a0c78760f1a6dfe3e50c1bab0cffa154603ce73e70508f1
+  sha256: 1fd217d1a7adc4dd224840bd4c606bd8d8423771ce98f7d6288baba2419fccc7
   patches:
     # RUNTIME_DEPENDENCIES fails when cross-compiling and would bundle the
     # conda-provided Vulkan loader into the app bundles
